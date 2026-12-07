@@ -1,0 +1,1 @@
+export{a as PartnerResetPasswordPage}from"./AuthComponents-8JDESHcN.js";

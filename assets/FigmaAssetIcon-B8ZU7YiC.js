@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-75ovkuds.js";var t=e();function n({src:e,alt:n,width:r,height:i,className:a=``}){return(0,t.jsx)(`img`,{src:e,alt:n,width:r,height:i,className:`block max-w-none shrink-0 ${a}`.trim(),style:{width:`${r}px`,height:`${i}px`,minWidth:`${r}px`,minHeight:`${i}px`}})}export{n as t};
