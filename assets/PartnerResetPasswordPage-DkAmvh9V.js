@@ -1,1 +1,0 @@
-export{a as PartnerResetPasswordPage}from"./AuthComponents-CG4V-urg.js";
