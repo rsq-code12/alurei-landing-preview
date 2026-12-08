@@ -1,1 +1,0 @@
-export{s as PartnerRequestSubmittedPage}from"./AuthComponents-uZwOstrG.js";
