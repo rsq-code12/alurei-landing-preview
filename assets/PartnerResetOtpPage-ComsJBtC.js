@@ -1,1 +1,0 @@
-export{o as PartnerResetOtpPage}from"./AuthComponents-8JDESHcN.js";

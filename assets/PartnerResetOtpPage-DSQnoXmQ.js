@@ -1,0 +1,1 @@
+export{o as PartnerResetOtpPage}from"./AuthComponents-CG4V-urg.js";

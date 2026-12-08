@@ -1,0 +1,1 @@
+export{c as PartnerPasswordChangedPage}from"./AuthComponents-CG4V-urg.js";

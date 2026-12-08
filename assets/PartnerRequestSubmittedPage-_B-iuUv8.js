@@ -1,0 +1,1 @@
+export{s as PartnerRequestSubmittedPage}from"./AuthComponents-CG4V-urg.js";
