@@ -1,0 +1,1 @@
+export{s as PartnerRequestSubmittedPage}from"./AuthComponents-Ds6nYZC1.js";

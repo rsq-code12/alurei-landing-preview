@@ -1,0 +1,1 @@
+export{a as PartnerResetPasswordPage}from"./AuthComponents-Ds6nYZC1.js";
