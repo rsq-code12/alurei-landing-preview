@@ -1,1 +1,0 @@
-export{o as PartnerResetOtpPage}from"./AuthComponents-Ds6nYZC1.js";
