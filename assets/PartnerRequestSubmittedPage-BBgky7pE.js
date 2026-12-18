@@ -1,1 +1,0 @@
-export{s as PartnerRequestSubmittedPage}from"./AuthComponents-D8EM-a9x.js";

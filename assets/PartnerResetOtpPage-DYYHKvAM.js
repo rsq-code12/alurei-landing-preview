@@ -1,1 +1,0 @@
-export{o as PartnerResetOtpPage}from"./AuthComponents-D8EM-a9x.js";

@@ -1,0 +1,1 @@
+export{a as PartnerResetPasswordPage}from"./AuthComponents-B5sHzGIU.js";

@@ -1,1 +1,0 @@
-export{c as PartnerPasswordChangedPage}from"./AuthComponents-D8EM-a9x.js";

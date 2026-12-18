@@ -1,1 +1,0 @@
-export{a as PartnerResetPasswordPage}from"./AuthComponents-D8EM-a9x.js";
